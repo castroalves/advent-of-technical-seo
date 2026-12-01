@@ -1,0 +1,8 @@
+# Private planning, full calendar, answers, and growth playbook (never push publicly)
+**/private/
+
+# OS & editor artifacts
+.DS_Store
+*.swp
+*.swo
+*~

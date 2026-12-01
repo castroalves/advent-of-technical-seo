@@ -1,0 +1,34 @@
+# Advent of Technical SEO — 2026 Edition
+
+24 daily challenges covering Technical SEO, Search Console & CWV APIs, WordPress/headless/WooCommerce scale, and AI Search & Coding-Agent Discovery — **Dec 1 – Dec 24, 2026**.
+
+Join the daily thread on [LinkedIn](https://linkedin.com/in/cadudecastroalves) or [X (@castroalves)](https://x.com/castroalves).
+
+## Schedule (Dec 1 – Dec 24, 2026)
+
+| Day | Date | Format | Challenge | Solution |
+| --- | --- | --- | --- | --- |
+| 01 | Tue, Dec 1 | Troubleshooting Puzzle | [#1 on Google, Invisible to ChatGPT Search & AI Agents](./day-01/README.md) | ⏳ Drops Dec 2 |
+| 02 | Wed, Dec 2 | Troubleshooting Puzzle | 🔒 Unlocks Dec 2 | 🔒 |
+| 03 | Thu, Dec 3 | Troubleshooting Puzzle | 🔒 Unlocks Dec 3 | 🔒 |
+| 04 | Fri, Dec 4 | Troubleshooting Puzzle | 🔒 Unlocks Dec 4 | 🔒 |
+| 05 | Sat, Dec 5 | Weekend Field Note | 🔒 Unlocks Dec 5 | — |
+| 06 | Sun, Dec 6 | Weekend Tear-Down | 🔒 Unlocks Dec 6 | — |
+| 07 | Mon, Dec 7 | Troubleshooting Puzzle | 🔒 Unlocks Dec 7 | 🔒 |
+| 08 | Tue, Dec 8 | Troubleshooting Puzzle | 🔒 Unlocks Dec 8 | 🔒 |
+| 09 | Wed, Dec 9 | Troubleshooting Puzzle | 🔒 Unlocks Dec 9 | 🔒 |
+| 10 | Thu, Dec 10 | Troubleshooting Puzzle | 🔒 Unlocks Dec 10 | 🔒 |
+| 11 | Fri, Dec 11 | Troubleshooting Puzzle | 🔒 Unlocks Dec 11 | 🔒 |
+| 12 | Sat, Dec 12 | Weekend Field Note | 🔒 Unlocks Dec 12 | — |
+| 13 | Sun, Dec 13 | Weekend Cheat Sheet | 🔒 Unlocks Dec 13 | — |
+| 14 | Mon, Dec 14 | Troubleshooting Puzzle | 🔒 Unlocks Dec 14 | 🔒 |
+| 15 | Tue, Dec 15 | Troubleshooting Puzzle | 🔒 Unlocks Dec 15 | 🔒 |
+| 16 | Wed, Dec 16 | Troubleshooting Puzzle | 🔒 Unlocks Dec 16 | 🔒 |
+| 17 | Thu, Dec 17 | Troubleshooting Puzzle | 🔒 Unlocks Dec 17 | 🔒 |
+| 18 | Fri, Dec 18 | Troubleshooting Puzzle | 🔒 Unlocks Dec 18 | 🔒 |
+| 19 | Sat, Dec 19 | Weekend Cheat Sheet | 🔒 Unlocks Dec 19 | — |
+| 20 | Sun, Dec 20 | Weekend Field Note | 🔒 Unlocks Dec 20 | — |
+| 21 | Mon, Dec 21 | Troubleshooting Puzzle | 🔒 Unlocks Dec 21 | 🔒 |
+| 22 | Tue, Dec 22 | Troubleshooting Puzzle | 🔒 Unlocks Dec 22 | 🔒 |
+| 23 | Wed, Dec 23 | Troubleshooting Puzzle | 🔒 Unlocks Dec 23 | 🔒 |
+| 24 | Thu, Dec 24 | Final Boss Puzzle | 🔒 Unlocks Dec 24 | 🔒 |
