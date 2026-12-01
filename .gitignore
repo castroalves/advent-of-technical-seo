@@ -1,5 +1,6 @@
-# Private planning, full calendar, answers, and growth playbook (never push publicly)
+# Private planning, full calendar, answers, playbook, and local workspace skills (never push publicly)
 **/private/
+.agents/
 
 # OS & editor artifacts
 .DS_Store
