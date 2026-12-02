@@ -20,4 +20,4 @@ Why is this happening, and how do you verify it in 10 seconds?
 
 Drop your diagnosis in the replies on [LinkedIn](https://linkedin.com/in/cadudecastroalves) or [X (@castroalves)](https://x.com/castroalves).
 
-*The breakdown drops tomorrow (Dec 2).*
+✅ **[Read the Official Breakdown →](./solution.md)**
