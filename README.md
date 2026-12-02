@@ -5,7 +5,7 @@
 Inspired by [Advent of Code](https://adventofcode.com/), curated from real production debugging rather than generic checklists.
 
 Curated by **Cadu de Castro Alves** — Co-founder & CTO at [Niara](https://niara.ai).  
-Join the daily thread: [LinkedIn](https://linkedin.com/in/cadudecastroalves) · [X (@castroalves)](https://x.com/castroalves)
+Join the daily thread: [LinkedIn](https://linkedin.com/in/cadudecastroalves) · [X (@ocadualves)](https://x.com/ocadualves)
 
 ## How It Works
 

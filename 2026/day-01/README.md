@@ -18,6 +18,6 @@ Yet when ChatGPT Search, Perplexity, or AI coding agents fetch your URLs, they t
 
 Why is this happening, and how do you verify it in 10 seconds?
 
-Drop your diagnosis in the replies on [LinkedIn](https://linkedin.com/in/cadudecastroalves) or [X (@castroalves)](https://x.com/castroalves).
+Drop your diagnosis in the replies on [LinkedIn](https://linkedin.com/in/cadudecastroalves) or [X (@ocadualves)](https://x.com/ocadualves).
 
 ✅ **[Read the Official Breakdown →](./solution.md)**

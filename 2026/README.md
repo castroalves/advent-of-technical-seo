@@ -2,7 +2,7 @@
 
 24 daily challenges covering Technical SEO, Search Console & CWV APIs, WordPress/headless/WooCommerce scale, and AI Search & Coding-Agent Discovery — **Dec 1 – Dec 24, 2026**.
 
-Join the daily thread on [LinkedIn](https://linkedin.com/in/cadudecastroalves) or [X (@castroalves)](https://x.com/castroalves).
+Join the daily thread on [LinkedIn](https://linkedin.com/in/cadudecastroalves) or [X (@ocadualves)](https://x.com/ocadualves).
 
 ## Schedule (Dec 1 – Dec 24, 2026)
 
