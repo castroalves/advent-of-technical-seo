@@ -16,4 +16,4 @@ Why is it still unindexed, and what exact fields do you inspect next?
 
 Drop your diagnosis in the replies on [LinkedIn](https://linkedin.com/in/cadudecastroalves) or [X (@ocadualves)](https://x.com/ocadualves).
 
-*The breakdown drops tomorrow (Dec 3).*
+✅ **[Read the Official Breakdown →](./solution.md)**

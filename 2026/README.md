@@ -9,8 +9,8 @@ Join the daily thread on [LinkedIn](https://linkedin.com/in/cadudecastroalves) o
 | Day | Date | Format | Challenge | Solution |
 | --- | --- | --- | --- | --- |
 | 01 | Tue, Dec 1 | Troubleshooting Puzzle | [#1 on Google, Invisible to ChatGPT Search & AI Agents](./day-01/README.md) | [Solution](./day-01/solution.md) |
-| 02 | Wed, Dec 2 | Troubleshooting Puzzle | [GSC Live Test Is Green, Yet the Page Still Isn't Indexed After 6 Weeks](./day-02/README.md) | ⏳ Drops Dec 3 |
-| 03 | Thu, Dec 3 | Troubleshooting Puzzle | 🔒 Unlocks Dec 3 | 🔒 |
+| 02 | Wed, Dec 2 | Troubleshooting Puzzle | [GSC Live Test Is Green, Yet the Page Still Isn't Indexed After 6 Weeks](./day-02/README.md) | [Solution](./day-02/solution.md) |
+| 03 | Thu, Dec 3 | Troubleshooting Puzzle | [35% of Your GSC API Clicks Are Missing (And It's Not the 1,000-Row Limit)](./day-03/README.md) | ⏳ Drops Dec 4 |
 | 04 | Fri, Dec 4 | Troubleshooting Puzzle | 🔒 Unlocks Dec 4 | 🔒 |
 | 05 | Sat, Dec 5 | Weekend Field Note | 🔒 Unlocks Dec 5 | — |
 | 06 | Sun, Dec 6 | Weekend Tear-Down | 🔒 Unlocks Dec 6 | — |
