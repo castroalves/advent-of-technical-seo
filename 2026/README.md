@@ -11,8 +11,8 @@ Join the daily thread on [LinkedIn](https://linkedin.com/in/cadudecastroalves) o
 | 01 | Tue, Dec 1 | Troubleshooting Puzzle | [#1 on Google, Invisible to ChatGPT Search & AI Agents](./day-01/README.md) | [Solution](./day-01/solution.md) |
 | 02 | Wed, Dec 2 | Troubleshooting Puzzle | [GSC Live Test Is Green, Yet the Page Still Isn't Indexed After 6 Weeks](./day-02/README.md) | [Solution](./day-02/solution.md) |
 | 03 | Thu, Dec 3 | Troubleshooting Puzzle | [35% of Your GSC API Clicks Are Missing (And It's Not the 1,000-Row Limit)](./day-03/README.md) | [Solution](./day-03/solution.md) |
-| 04 | Fri, Dec 4 | Troubleshooting Puzzle | [GPTBot & ClaudeBot Spiked Origin CPU to 100% — And Crawl-delay Won't Save You](./day-04/README.md) | ⏳ Drops Dec 5 |
-| 05 | Sat, Dec 5 | Weekend Field Note | 🔒 Unlocks Dec 5 | — |
+| 04 | Fri, Dec 4 | Troubleshooting Puzzle | [GPTBot & ClaudeBot Spiked Origin CPU to 100% — And Crawl-delay Won't Save You](./day-04/README.md) | [Solution](./day-04/solution.md) |
+| 05 | Sat, Dec 5 | Weekend Field Note | [GSC Says `robots.txt` Failed, Browser Shows 200 OK — 60-Second WAF & Bot Triage](./day-05/README.md) | — |
 | 06 | Sun, Dec 6 | Weekend Tear-Down | 🔒 Unlocks Dec 6 | — |
 | 07 | Mon, Dec 7 | Troubleshooting Puzzle | 🔒 Unlocks Dec 7 | 🔒 |
 | 08 | Tue, Dec 8 | Troubleshooting Puzzle | 🔒 Unlocks Dec 8 | 🔒 |

@@ -18,4 +18,4 @@ Why won't `Crawl-delay` work here, and what do you implement instead?
 
 Drop your diagnosis in the replies on [LinkedIn](https://linkedin.com/in/cadudecastroalves) or [X (@ocadualves)](https://x.com/ocadualves).
 
-*The breakdown drops tomorrow (Dec 5).*
+✅ **[Read the Official Breakdown →](./solution.md)**
