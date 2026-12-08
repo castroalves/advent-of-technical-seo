@@ -14,8 +14,8 @@ Join the daily thread on [LinkedIn](https://linkedin.com/in/cadudecastroalves) o
 | 04 | Fri, Dec 4 | Troubleshooting Puzzle | [GPTBot & ClaudeBot Spiked Origin CPU to 100% — And Crawl-delay Won't Save You](./day-04/README.md) | [Solution](./day-04/solution.md) |
 | 05 | Sat, Dec 5 | Weekend Field Note | [GSC Says `robots.txt` Failed, Browser Shows 200 OK — 60-Second WAF & Bot Triage](./day-05/README.md) | — |
 | 06 | Sun, Dec 6 | Weekend Tear-Down | [Measuring Conversational & AI Search Without Black-Box Prompt Trackers](./day-06/README.md) | — |
-| 07 | Mon, Dec 7 | Troubleshooting Puzzle | [`?srsltid=` and `?utm_` Exploded Crawl Budget and Serverless Bills 400%](./day-07/README.md) | ⏳ Drops Dec 8 |
-| 08 | Tue, Dec 8 | Troubleshooting Puzzle | 🔒 Unlocks Dec 8 | 🔒 |
+| 07 | Mon, Dec 7 | Troubleshooting Puzzle | [`?srsltid=` and `?utm_` Exploded Crawl Budget and Serverless Bills 400%](./day-07/README.md) | [Solution](./day-07/solution.md) |
+| 08 | Tue, Dec 8 | Troubleshooting Puzzle | [Your Docs Rank #3 on Google, Yet Claude Code & Antigravity Recommend Your Competitor](./day-08/README.md) | ⏳ Drops Dec 9 |
 | 09 | Wed, Dec 9 | Troubleshooting Puzzle | 🔒 Unlocks Dec 9 | 🔒 |
 | 10 | Thu, Dec 10 | Troubleshooting Puzzle | 🔒 Unlocks Dec 10 | 🔒 |
 | 11 | Fri, Dec 11 | Troubleshooting Puzzle | 🔒 Unlocks Dec 11 | 🔒 |
