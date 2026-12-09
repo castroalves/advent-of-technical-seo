@@ -20,4 +20,4 @@ Why are coding agents skipping your product, and what technical web standards fi
 
 Drop your diagnosis in the replies on [LinkedIn](https://linkedin.com/in/cadudecastroalves) or [X (@ocadualves)](https://x.com/ocadualves).
 
-*The breakdown drops tomorrow (Dec 9).*
+✅ **[Read the Official Breakdown →](./solution.md)**
