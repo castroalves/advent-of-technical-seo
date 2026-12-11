@@ -18,4 +18,4 @@ What hidden crawler limit did you hit, and how do you verify and fix it?
 
 Drop your diagnosis in the replies on [LinkedIn](https://linkedin.com/in/cadudecastroalves) or [X (@ocadualves)](https://x.com/ocadualves).
 
-*The breakdown drops tomorrow (Dec 11).*
+✅ **[Read the Official Breakdown →](./solution.md)**
