@@ -18,10 +18,10 @@ Join the daily thread on [LinkedIn](https://linkedin.com/in/cadudecastroalves) o
 | 08 | Tue, Dec 8 | Troubleshooting Puzzle | [Your Docs Rank #3 on Google, Yet Claude Code & Antigravity Recommend Your Competitor](./day-08/README.md) | [Solution](./day-08/solution.md) |
 | 09 | Wed, Dec 9 | Troubleshooting Puzzle | [Hero Image Is 65 KB AVIF + Preloaded, Yet LCP Is Still 5 Seconds](./day-09/README.md) | [Solution](./day-09/solution.md) |
 | 10 | Thu, Dec 10 | Troubleshooting Puzzle | [200 OK and 380 KB Brotli — Yet Bottom Copy & JSON-LD Aren't Indexed](./day-10/README.md) | [Solution](./day-10/solution.md) |
-| 11 | Fri, Dec 11 | Troubleshooting Puzzle | [Valid `hreflang` & Canonical in View Source, Ignored by Google](./day-11/README.md) | ⏳ Drops Dec 12 |
-| 12 | Sat, Dec 12 | Weekend Field Note | 🔒 Unlocks Dec 12 | — |
-| 13 | Sun, Dec 13 | Weekend Cheat Sheet | 🔒 Unlocks Dec 13 | — |
-| 14 | Mon, Dec 14 | Troubleshooting Puzzle | 🔒 Unlocks Dec 14 | 🔒 |
+| 11 | Fri, Dec 11 | Troubleshooting Puzzle | [Valid `hreflang` & Canonical in View Source, Ignored by Google](./day-11/README.md) | [Solution](./day-11/solution.md) |
+| 12 | Sat, Dec 12 | Weekend Field Note | [Lighthouse 98 vs. CrUX Failing — Why We Built Both PSI and CrUX Into Our Site Audit](./day-12/README.md) | — |
+| 13 | Sun, Dec 13 | Weekend Cheat Sheet | [The 2026 Agent-Ready Web Stack (`Accept: text/markdown`, `llms.txt`, `Content-Signal`, WebMCP)](./day-13/README.md) | — |
+| 14 | Mon, Dec 14 | Troubleshooting Puzzle | [We Decoupled WordPress Into a Static Site. LCP Hit 0.8s — Traffic Dropped 40%. Why?](./day-14/README.md) | ⏳ Drops Dec 15 |
 | 15 | Tue, Dec 15 | Troubleshooting Puzzle | 🔒 Unlocks Dec 15 | 🔒 |
 | 16 | Wed, Dec 16 | Troubleshooting Puzzle | 🔒 Unlocks Dec 16 | 🔒 |
 | 17 | Thu, Dec 17 | Troubleshooting Puzzle | 🔒 Unlocks Dec 17 | 🔒 |
