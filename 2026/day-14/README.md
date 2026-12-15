@@ -18,4 +18,4 @@ What **4 decoupled WordPress SEO traps** silently broke your launch?
 
 Drop your diagnosis in the replies on [LinkedIn](https://linkedin.com/in/cadudecastroalves) or [X (@ocadualves)](https://x.com/ocadualves).
 
-*The breakdown drops tomorrow (Dec 15).*
+✅ **[Read the Official Breakdown →](./solution.md)**
