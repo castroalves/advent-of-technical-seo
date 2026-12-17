@@ -18,4 +18,4 @@ How do you solve this programmatically at the data and template layer?
 
 Drop your diagnosis in the replies on [LinkedIn](https://linkedin.com/in/cadudecastroalves) or [X (@ocadualves)](https://x.com/ocadualves).
 
-*The breakdown drops tomorrow (Dec 16).*
+✅ **[Read the Official Breakdown →](./solution.md)**
